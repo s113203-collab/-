@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D 賽車遊戲</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="ui-container">
+        <div id="instructions">
+            <h2>操作說明</h2>
+            <p><strong>左右移動：</strong> A / D 或 ← / →</p>
+            <p><strong>加　　速：</strong> W 或 ↑</p>
+            <p><strong>減　　速：</strong> S 或 ↓</p>
+            <div id="livery-selection">
+                <h3>選擇塗裝</h3>
+                <button class="livery-btn active" data-livery="ferrari">法拉利</button>
+                <button class="livery-btn" data-livery="redbull">紅牛</button>
+                <button class="livery-btn" data-livery="mercedes">賓士</button>
+            </div>
+            <button id="startButton">開始遊戲</button>
+        </div>
+        <div id="score" style="display: none;">距離: 0 M</div>
+        <div id="timer" style="display: none;">時間: 0.00</div>
+    </div>
+    
+    <div id="game-container">
+        <!-- 3D 場景將會被渲染在這裡 -->
+    </div>
+
+    <div id="message-box" style="display: none;">
+        <!-- 遊戲訊息會顯示在這裡 -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

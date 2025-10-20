@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    overflow: hidden; /* 防止捲動 */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#game-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+canvas {
+    display: block; /* 移除 canvas 下方的額外空間 */
+}
+
+/* UI 容器 */
+#ui-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    color: white;
+}
+
+#instructions {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    border: 2px solid #555;
+}
+
+#instructions h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+#instructions p {
+    margin: 10px 0;
+}
+
+#startButton {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #2ecc40; /* Green */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#startButton:hover {
+    background-color: #28b434;
+}
+
+#livery-selection {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#livery-selection h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.livery-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 2px solid #777;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+    margin: 0 5px;
+    border-radius: 4px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.livery-btn:hover {
+    background-color: #666;
+}
+
+.livery-btn.active {
+    border-color: #2ecc40; /* Green */
+    background-color: #444;
+}
+
+
+#score {
+    position: fixed;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    color: white;
+    z-index: 10;
+    text-shadow: 2px 2px 4px #000;
+}
+
+#message-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    z-index: 30;
+    text-align: center;
+    font-size: 28px;
+    display: none; /* 預設隱藏 */
+}
+
+#message-box button {
+    padding: 12px 25px;
+    font-size: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #2ecc40;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+
+#timer {
+    position: fixed;
+    top: 45px; /* Below the score */
+    right: 20px;
+    font-size: 24px;
+    color: white;
+    z-index: 10;
+    text-shadow: 2px 2px 4px #000;
+}
